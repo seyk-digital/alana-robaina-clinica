@@ -1,6 +1,6 @@
 # Alana Robaina Estética Avançada
 
-Site one-page estático, pronto para GitHub e Vercel. Não utiliza dependências de runtime; os scripts usam apenas Node.js.
+Site one-page estático, marcado como prévia para apresentação. Não utiliza dependências de runtime; os scripts usam apenas Node.js.
 
 ## Requisitos
 
@@ -39,6 +39,6 @@ Não há variáveis de ambiente necessárias. Configure o domínio e a canonical
 ## Estrutura
 
 - public/: página e recursos estáticos
-- scripts/build.mjs: build e checagem de arquivos essenciais
+- build.mjs: build e checagem de arquivos essenciais
 - scripts/serve.mjs: servidor local sem dependências
 - vercel.json: configuração de deploy
